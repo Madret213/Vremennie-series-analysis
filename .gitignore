@@ -1,0 +1,9 @@
+# Large raw dataset (>50 MB)
+granger_covid/data/vaccination_all_tweets.csv
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
