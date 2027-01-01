@@ -45,8 +45,12 @@
              '------------------------------------------'
 ```
 
+Я - нейрослоп монстр.
+
 ## Структура репозитория
 
-- `covid_analiz/` — анализ волн и периодичности данных COVID-19 (`analiz_bolezn.py`, `dannye_covid.csv`, графики)
-- `granger_covid/` — тест причинности по Грейнджеру на данных о вакцинации (`analiz_grendzhera.py`, результаты, графики; файл `data/vaccination_all_tweets.csv` исключён через `.gitignore` из-за размера ~86 МБ)
-- `Kalman/` — VAR / фильтр Калмана для данных ЭКГ (`var_kalman_ecg.py`, `ЭКГ_8_отведений_Калман.csv`, `results/`)
+- `covid_analiz/` — анализ волн и периодичности данных COVID-19 (`analiz_bolezn.ipynb`, `dannye_covid.csv`, графики)
+- `granger_covid/` — тест причинности по Грейнджеру на данных о вакцинации (`analiz_grendzhera.ipynb`, результаты, графики; файл `data/vaccination_all_tweets.csv` исключён через `.gitignore` из-за размера ~86 МБ)
+- `Kalman/` — VAR / фильтр Калмана для данных ЭКГ (`var_kalman_ecg.ipynb`, `ЭКГ_8_отведений_Калман.csv`, `results/`)
+- `ideal_prediction/` — разбор «идеального» прогноза ЭКГ моделью `LSTM(4)` на записи MIT-BIH №100 (`ecg_prediction.ipynb`, `100.csv`)
+- `videopletizmogramma/` — поиск систолических пиков и оценка качества RR-интервалов в видеоплетизмограмме по алгоритму Neshitov et al. (2021) с валидацией по синхронной контактной ФПГ (`poisk_pikov_vpg.ipynb`, `geom.txt`, `Contact.txt`, таблицы и графики)
